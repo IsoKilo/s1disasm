@@ -2161,7 +2161,14 @@ Map_Flash:	include	"_maps/Ring Flash.asm"
 ; ===========================================================================
 ; >>> Title screen objects (includes AnimateSprite)
 		include	"Title Screen/Objects/Title Sonic/Code.asm"
+		include	"Title Screen/Objects/Title Sprites/Code.asm"
+		include	"Title Screen/Objects/Title Sonic/Animations.asm"
+		include	"Title Screen/Objects/Title Sprites/Animations.asm"
 
+		include	"_incObj/sub AnimateSprite.asm"	; mixed in here, this was probably the first use of it
+
+Map_PSB:	include	"Title Screen/Objects/Title Sprites/Mappings.asm"
+Map_TSon:	include	"Title Screen/Objects/Title Sonic/Mappings.asm"
 
 ; ===========================================================================
 ; >>> More Badniks and level objects
