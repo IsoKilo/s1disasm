@@ -319,7 +319,7 @@ PalCycle_SBZ:
 ; Palette cycle data bincludes
 ; ---------------------------------------------------------------------------
 
-Pal_TitleCyc_Water:	binclude	"palette/Cycle - Title Screen Water.bin"
+Pal_TitleCyc_Water:	binclude	"Title Screen/Graphics/Water Cycle.pal"
 Pal_GHZCyc_Water:	binclude	"palette/Cycle - GHZ.bin"
 Pal_LZCyc_Waterfall:	binclude	"palette/Cycle - LZ Waterfall.bin"
 Pal_LZCyc_Conveyor:	binclude	"palette/Cycle - LZ Conveyor Belt.bin"
@@ -1036,8 +1036,8 @@ palid_Ending:		makePalEntry	Pal_Ending, 		v_palette_line_1
 ; ---------------------------------------------------------------------------
 
 Pal_SegaBG:		bincludeEndMarker	"SEGA Screen/Graphics/Main Palette.pal"
-Pal_Title:		bincludeEndMarker	"palette/Title Screen.bin"
-Pal_LevelSel:		bincludeEndMarker	"palette/Level Select.bin"
+Pal_Title:		bincludeEndMarker	"Title Screen/Graphics/Main Palette.pal"
+Pal_LevelSel:		bincludeEndMarker	"Title Screen/Graphics/Level Select Palette.pal"
 Pal_Sonic:		bincludeEndMarker	"palette/Sonic.bin"
 Pal_GHZ:		bincludeEndMarker	"palette/Green Hill Zone.bin"
 Pal_LZ:			bincludeEndMarker	"palette/Labyrinth Zone.bin"

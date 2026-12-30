@@ -10,19 +10,19 @@
                     "name": "0E Title Sonic",
                     "palettes": [
                         {
-                            "path": "../palette/Title Screen.bin",
+                            "path": "../Title Screen/Graphics/Main Palette.pal",
                             "length": 4
                         }
                     ],
                     "art": {
-                        "path": "../artnem/Title Screen Sonic.nem",
+                        "path": "../Title Screen/Objects/Title Sonic/Tiles.nem",
                         "compression": "Nemesis",
                         "offset": 0,
                         "extra": [],
                         "paletteLine": 1
                     },
                     "mappings": {
-                        "path": "../_maps/Title Screen Sonic.asm",
+                        "path": "../Title Screen/Objects/Title Sonic/Mappings.asm",
                         "label": ""
                     },
                     "dplcs": {
@@ -39,19 +39,19 @@
                     "name": "0F PSB + Sprite Filler",
                     "palettes": [
                         {
-                            "path": "../palette/Title Screen.bin",
+                            "path": "../Title Screen/Graphics/Main Palette.pal",
                             "length": 4
                         }
                     ],
                     "art": {
-                        "path": "../artnem/Title Screen Foreground.nem",
+                        "path": "../Title Screen/Graphics/Foreground Tiles.nem",
                         "compression": "Nemesis",
                         "offset": 0,
                         "extra": [],
                         "paletteLine": 0
                     },
                     "mappings": {
-                        "path": "../_maps/Press Start and TM.asm",
+                        "path": "../Title Screen/Objects/Title Sprites/Mappings.asm",
                         "label": ""
                     },
                     "dplcs": {
@@ -68,19 +68,19 @@
                     "name": "0F Trademark",
                     "palettes": [
                         {
-                            "path": "../palette/Title Screen.bin",
+                            "path": "../Title Screen/Graphics/Main Palette.pal",
                             "length": 4
                         }
                     ],
                     "art": {
-                        "path": "../artnem/Title Screen TM.nem",
+                        "path": "../Title Screen/Objects/Title Sprites/Tiles.nem",
                         "compression": "Nemesis",
                         "offset": 0,
                         "extra": [],
                         "paletteLine": 1
                     },
                     "mappings": {
-                        "path": "../_maps/Press Start and TM.asm",
+                        "path": "../Title Screen/Objects/Title Sprites/Mappings.asm",
                         "label": ""
                     },
                     "dplcs": {

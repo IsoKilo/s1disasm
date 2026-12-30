@@ -120,10 +120,10 @@ PSB_PrsStart:	; Routine 2
 
 ; ===========================================================================
 
-		include	"_anim/Title Screen Sonic.asm"
-		include	"_anim/Press Start and TM.asm"
+		include	"Title Screen/Objects/Title Sonic/Animations.asm"
+		include	"Title Screen/Objects/Title Sprites/Animations.asm"
 
 		include	"_incObj/sub AnimateSprite.asm"	; mixed in here, this was probably the first use of it
 
-Map_PSB:	include	"_maps/Press Start and TM.asm"
-Map_TSon:	include	"_maps/Title Screen Sonic.asm"
+Map_PSB:	include	"Title Screen/Objects/Title Sprites/Mappings.asm"
+Map_TSon:	include	"Title Screen/Objects/Title Sonic/Mappings.asm"
