@@ -899,8 +899,8 @@ PCycSega_FadeIn:
 
 ; ===========================================================================
 ; >>> Palette cycle data used for Sega screen
-Pal_Sega1:	bincludeEndMarker	"palette/Sega1.bin"	; used during the light scanning effect
-Pal_Sega2:	bincludeEndMarker	"palette/Sega2.bin"	; used during the fade-in (three color sets, 5+1 colors each)
+Pal_Sega1:	bincludeEndMarker	"SEGA Screen/Graphics/Scan Cycle.pal"	; used during the light scanning effect
+Pal_Sega2:	bincludeEndMarker	"SEGA Screen/Graphics/Fade Cycle.pal"	; used during the fade-in (three color sets, 5+1 colors each)
 
 
 ; ===========================================================================
@@ -1035,7 +1035,7 @@ palid_Ending:		makePalEntry	Pal_Ending, 		v_palette_line_1
 ; Palette data bincludes
 ; ---------------------------------------------------------------------------
 
-Pal_SegaBG:		bincludeEndMarker	"palette/Sega Background.bin"
+Pal_SegaBG:		bincludeEndMarker	"SEGA Screen/Graphics/Main Palette.pal"
 Pal_Title:		bincludeEndMarker	"palette/Title Screen.bin"
 Pal_LevelSel:		bincludeEndMarker	"palette/Level Select.bin"
 Pal_Sonic:		bincludeEndMarker	"palette/Sonic.bin"
